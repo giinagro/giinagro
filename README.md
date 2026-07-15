@@ -119,9 +119,9 @@ Acredito que tecnologia e criatividade caminham juntas — e quero unir essas du
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-c8f7f2?style=for-the-badge&logo=linkedin)](LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-c8f7f2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/giovanna-grossi-57908b213)
 
-[![Email](https://img.shields.io/badge/Email-ffe4ec?style=for-the-badge&logo=gmail)](mailto:EMAIL)
+[![Email](https://img.shields.io/badge/Email-ffe4ec?style=for-the-badge&logo=gmail)](pimpy.inacio@gmail.com)
 
 </div>
 
